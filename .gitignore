@@ -1,0 +1,13 @@
+# Kişisel veriler (notlar ve ayarlar) – asla depoya girmesin
+notlar.md
+notlar.md.*
+ayarlar.ini
+*.log
+*.tmp
+
+# Derleme çıktısı (Releases üzerinden dağıtılır)
+*.exe
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini

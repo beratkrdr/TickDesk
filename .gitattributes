@@ -1,0 +1,6 @@
+* text=auto
+*.bat text eol=crlf
+*.cs text diff=csharp
+*.md text
+*.ico binary
+*.exe binary
